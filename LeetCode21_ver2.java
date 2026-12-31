@@ -36,6 +36,23 @@ class Solution21 {
 
 
 public class LeetCode21_ver2 {
-    public static void main(String[] args){}
+    public static void main(String[] args) {
+        ListNode list1 = new ListNode(1);
+        list1.next = new ListNode(2);
+        list1.next.next = new ListNode(4);
 
+        ListNode list2 = new ListNode(1);
+        list2.next = new ListNode(3);
+        list2.next.next = new ListNode(4);
+
+        Solution21 solution = new Solution21();
+        ListNode result = solution.mergeTwoLists(list1, list2);
+
+        while (result != null) {
+            System.out.print(result.val);
+            if (result.next != null) System.out.print(" -> ");
+            result = result.next;
+        }
+        System.out.println();
+    }
 }
